@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year, Aneeba</title>
+  <meta name="description" content="A little New Year corner of the internet made just for Aneeba.">
+  <meta name="theme-color" content="#fff3f7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23fff1f5'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-size='52'%3E%E2%99%A1%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="sky" aria-hidden="true"></div>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">For Aneeba</a>
+      <nav class="nav-links" aria-label="Pages">
+        <a class="nav-link" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="letter.html">New Year Letter</a>
+        <a class="nav-link" href="reasons.html">Why You</a>
+        <a class="nav-link" href="angry.html">A Little Note</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+
+    <section class="hero">
+      
+
+      <span class="eyebrow"><span class="dot"></span> a little New Year surprise, made for you</span>
+      <h1 class="display">Happy New Year,<br><span class="name">Aneeba</span></h1>
+      <p class="hero-sub">
+        A whole little website, just for you. Because a normal "Happy New Year" message felt
+        too plain for you.
+      </p>
+      <p class="hero-note">same us, new year, and you still not talking to me</p>
+
+      <div class="hero-actions">
+        <button class="btn" id="celebrateBtn" type="button">Celebrate us</button>
+        <a class="btn ghost" href="letter.html">Read your letter</a>
+      </div>
+
+      <div class="countdown-wrap reveal">
+        <p class="countdown-label">counting down to our next chapter</p>
+        <div class="countdown" id="countdown" aria-label="New Year countdown">
+          <div class="time-box"><span class="num" id="cd-days">00</span><span class="unit">Days</span></div>
+          <div class="time-box"><span class="num" id="cd-hours">00</span><span class="unit">Hours</span></div>
+          <div class="time-box"><span class="num" id="cd-mins">00</span><span class="unit">Minutes</span></div>
+          <div class="time-box"><span class="num" id="cd-secs">00</span><span class="unit">Seconds</span></div>
+        </div>
+        <p class="countdown-msg" id="countdown-msg"></p>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="doors-title">
+      <div class="section-head reveal">
+        <p class="kicker">pick a page</p>
+        <h2 id="doors-title">Made for you</h2>
+        <p class="lead">A few little pages. Start anywhere.</p>
+      </div>
+
+      <div class="doors">
+        <a class="door reveal" href="letter.html" style="--d:.05s">
+          <h3>New Year Letter</h3>
+          <p>A little something from my heart to yours. Sweet and honest.</p>
+          <span class="door-go">open it →</span>
+        </a>
+        <a class="door reveal" href="reasons.html" style="--d:.12s">
+          <h3>Why You</h3>
+          <p>No big reason. No logic. My brain gave up, but my heart didn't.</p>
+          <span class="door-go">see why →</span>
+        </a>
+        <a class="door reveal" href="angry.html" style="--d:.19s">
+          <h3>A Little Note</h3>
+          <p>About the current situation between us. Read quietly.</p>
+          <span class="door-go">read it →</span>
+        </a>
+        <a class="door reveal" href="letter.html#promises" style="--d:.26s">
+          <h3>My Promises</h3>
+          <p>A few New Year promises from me, for every year ahead.</p>
+          <span class="door-go">read them →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="note-title">
+      <div class="section-head reveal">
+        <p class="kicker">before you go</p>
+        <h2 id="note-title">One small thing</h2>
+        <p class="lead">
+          I want to spend every coming year with you. Not just the easy ones — all of them,
+          including the ones where we argue and you refuse to talk to me. Especially those,
+          because I'd still rather be with you.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="made">made with a lot of love (and a little patience)</p>
+    <p class="small">Happy New Year, Aneeba. Here's to us.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="letter.html">New Year Letter</a>
+      <a href="reasons.html">Why You</a>
+      <a href="angry.html">A Little Note</a>
+    </div>
+  </footer>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Play music" title="Play a little tune">M</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
